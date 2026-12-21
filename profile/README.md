@@ -33,3 +33,7 @@ Real output from the synthetic example, 2026-12-21: 116 comments, 48 positive, 2
 ## License
 
 Projects here use the MIT license unless a repository says otherwise.
+
+---
+
+Created by [Camillo Dantas](https://github.com/camillodantas), SEO for AI specialist and CEO of Success Makers. [camillodantas.com](https://camillodantas.com)

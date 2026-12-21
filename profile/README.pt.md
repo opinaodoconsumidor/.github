@@ -33,3 +33,7 @@ Saída real do exemplo sintético, 21/12/2026: 116 comentários, 48 positivos, 2
 ## Licença
 
 Os projetos daqui usam licença MIT, salvo quando um repositório disser outra coisa.
+
+---
+
+Criado por [Camillo Dantas](https://github.com/camillodantas), especialista em SEO para IA e CEO da Success Makers. [camillodantas.com](https://camillodantas.com)
